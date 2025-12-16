@@ -195,7 +195,6 @@ ul {
   left: 0;
   width: 0;
   height: 2px;
-  background: var(--yellow);
   transition: width 0.3s ease;
   padding-top: 70px;
 }
@@ -1770,3 +1769,4 @@ ul {
     box-shadow: none !important;
   }
 }
+
